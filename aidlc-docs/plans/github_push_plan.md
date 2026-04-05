@@ -17,9 +17,9 @@
   - API documentation for both endpoints (POST /api/tasks, GET /api/tasks)
   - Project structure
 
-- [ ] **Step 4: Initialize git repo and make initial commit**
+- [x] **Step 4: Initialize git repo and make initial commit**
   `git init`, stage all project files, create initial commit.
 
-- [ ] **Step 5: Create GitHub repo and push**
+- [x] **Step 5: Create GitHub repo and push**
   Use `gh repo create` to create a new remote repository and push.
   **Decisions:** Public repo, named `task_manager`, under personal GitHub account.
